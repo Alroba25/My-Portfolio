@@ -4,30 +4,30 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="jigar sable, portfolio, jigar, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
-    <meta name="description" content="Welcome to Jigar's Portfolio. Full-Stack Web Developer and Android App Developer" />
+    <meta name="keywords" content="Mohamed Alrob3, portfolio, full stack developer, web developer, frontend developer, backend developer, portfolio website" />
+    <meta name="description" content="Welcome to Mohamed Alrob3's Portfolio. Full-Stack Web Developer specializing in Frontend and Backend development." />
+    <meta name="author" content="Mohamed Alrob3" />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
-    <title>Portfolio | Hamza Zakriya</title>
+    <title>Portfolio | Mohamed Alrob3</title>
 </head>
-<!-- <body oncontextmenu="return false"> -->
-<header>
-        <a href="/" class="logo"><i class=""></i> Hamza Zakriya</a>
+<body>
+<header role="banner">
+        <a href="#home" class="logo" aria-label="Home"><i class="fas fa-code"></i> Mohamed Alrob3</a>
 
-        <div id="menu" class="fas fa-bars"></div>
-        <nav class="navbar">
+        <button id="menu" class="fas fa-bars" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
             <ul>
-            <li><a class="active" href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#Achievements">Achievements</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a class="active" href="#home" aria-label="Home section">Home</a></li>
+            <li><a href="#about" aria-label="About section">About</a></li>
+            <li><a href="#skills" aria-label="Skills section">Skills</a></li>
+            <li><a href="#projects" aria-label="Projects section">Projects</a></li>
+            <li><a href="#experience" aria-label="Experience section">Experience</a></li>
+            <li><a href="#contact" aria-label="Contact section">Contact</a></li>
             </ul>
         </nav>
 </header>
@@ -35,64 +35,59 @@
 
 
 <!-- hero section starts -->
-<section class="home" id="home">
-    <div id="particles-js"></div>
+<section class="home" id="home" aria-label="Hero section">
+    <div id="particles-js" aria-hidden="true"></div>
 
     <div class="content">
-    <h2>Hi There,<br/> I'm M.Hamza <span>Zakriya</span></h2>
-    <p>I am into <span class="typing-text"></span></p> 
-    <a href="#about" class="btn"><span>About Me</span>
-       <i class="fas fa-arrow-circle-down"></i> 
+    <h1>Hi There,<br/> I'm M.Mohamed <span>Alrob3</span></h1>
+    <p>I am into <span class="typing-text" aria-live="polite"></span></p> 
+    <a href="#about" class="btn" aria-label="Learn more about me"><span>About Me</span>
+       <i class="fas fa-arrow-circle-down" aria-hidden="true"></i> 
     </a>
     <div class="socials">
-        <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="www.linkedin.com/in/muhammad-hamza-315hz02" target="_blank"><i class="fab fa-linkedin"></i></a></li> 
-          <li><a class="github" aria-label="GitHub" href="https://github.com/hamzazkriya02" target="_blank"><i class="fab fa-github"></i></a></li>
-         <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=yxgzd8o"><i class="fab fa-instagram" target="_blank"></i></a></li>
-          <li><a class="dev" aria-label="TikTok" href="https://www.tiktok.com/@developer_hz?_r=1&_t=ZS-91qwPWdCWPt" target="_blank"><i class="fab fa-tiktok"></i></a></li>
-			<li><a class="youtube" aria-label="Youtube" href="https://www.youtube.com/@HamzaZakriya02" target="_blank"><i class="fab fa-youtube"></i></a></li>
-			<li><a class="whatsapp" aria-label="Whatsapp" href="https://wa.me/923175161053" target="_blank"><i class="fab fa-whatsapp"></i></a></li>
+        <ul class="social-icons" role="list">
+          <li><a class="linkedin" aria-label="Visit my LinkedIn profile" href="https://www.linkedin.com/in/alrob3" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li> 
+          <li><a class="github" aria-label="Visit my GitHub profile" href="https://github.com/Alroba25" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+         <li><a class="instagram" aria-label="Visit my Instagram profile" href="/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+			<li><a class="whatsapp" aria-label="Contact me on WhatsApp" href="/" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a></li>
         </ul>
       </div>
     </div>
 <div class="image">
-    <img draggable="false" class="tilt" src="./assets/images/My Imageps.jpg" alt="Hamza image">
+    <img draggable="false" class="tilt" src="./assets/images/me.jpeg" alt="Mohamed Alrob3 - Full Stack Developer">
 </div>
 </section>
 <!-- hero section ends -->
 
 
 <!-- about section starts -->
-<section class="about" id="about">
+<section class="about" id="about" aria-label="About section">
     <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
     
     <div class="row">
 
     <div class="image">
-        <img draggable="false" class="tilt" src="./assets/images/My Image.jpg" alt="Hamza">
+        <img draggable="false" class="tilt" src="./assets/images/me.jpeg" alt="Alrob3">
     </div>
     <div class="content">
-        <h3>I'm Hamza</h3>
+        <h3>I'm Alrob3</h3>
         <span class="tag">Full Stack Web Developer</span>
         
-        <p>I’M A Student of BS Computer Science at the Islamia University of Bahawalpur. 
+        <p>I’M A Student of BS Computer Science at the OUIT (Obour - University - Information & Technology). 
           A challenging and responsible position with skill orientation where creativity innovation and sound management can be utilized to produce and maintain a motivated profit-minded workforce while allowing growth in the organization.. </p>
         
         <div class="box-container">
   <div class="box left-box">
-    <p><span>Father's Name:</span> Ghulam Zakriya</p>
-    <p><span>Date of Birth:</span> June 19, 2005</p>
-    <p><span>CNIC No:</span> xxxxx-xxxxxxx-x</p>
-    <p><span>Domicile:</span> Lodhran (Punjab)</p>
+    <p><span>Date of Birth:</span> Oct 22, 2005</p>
     <p><span>Gender:</span> Male</p>
     <p><span>Religion:</span> Islam</p>
   </div>
   <div class="box right-box">
     <p><span>Marital Status:</span> Single</p>
-    <p><span>Nationality:</span> Pakistan</p>
-    <p><span>Email:</span> hz@gmail.com</p>
-    <p><span>Location:</span> Dunyapur, Pakistan</p>
-    <p><span>Phone:</span> +00 000 0000 000</p>
+    <p><span>Nationality:</span> Egypt</p>
+    <p><span>Email:</span> mohamedadelar23@gmail.com</p>
+    <p><span>Location:</span> Cairo , Egypt</p>
+    <p><span>Phone:</span> +201070072878</p>
     <p><span>Age:</span> 20</p>
   </div>
 </div>
@@ -100,7 +95,7 @@
 
         
         <div class="resumebtn">
-             <a href="https://drive.google.com/file/d/1KrZ71KMaN1hTzcpewKxj3AmVbrui6Xq2/view?usp=sharing" target="_blank" class="btn"><span>Resume</span> 
+             <a href="./assets/Mohamed Adel Alroba's Resume V2.pdf" target="_blank" class="btn"><span>Resume</span> 
              <i class="fas fa-chevron-right"></i>
             </a>
         </div>
@@ -109,15 +104,8 @@
     </div>
 </section>
 <!-- about section ends -->
-
-
-	
-	
-	
-	
-	
 	<!-- skills section starts -->
-<section class="skills" id="skills">
+<section class="skills" id="skills" aria-label="Skills section">
 
     <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
 
@@ -128,127 +116,110 @@
         <div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735675944/Salman%20Yasin%20Portfolio/Icons/fu2xvivsyqk4fxp7pv56.png" alt="Docker">HTML</div>
         <div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735675944/Salman%20Yasin%20Portfolio/Icons/wkydetnib1vmwzjggxt0.png" alt="Kubernetes">CSS</div>
 				<div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735675944/Salman%20Yasin%20Portfolio/Icons/l1wflrgddftqyb3rptc0.png" alt="Kubernetes">JavaScript</div>
-				<div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735675942/Salman%20Yasin%20Portfolio/Icons/txjemw8vwosovz3xcvtx.png" alt="Kubernetes">WordPress</div>
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript">
+  TypeScript
+</div>
+
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+  React
+</div>
+
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+  Next.JS
+</div>
+
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="Redux">
+  Redux
+</div>
+
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">
+  Tailwind CSS
+</div>
+
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+  Bootstrap
+</div>
+<div class="tech-itemm">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass">
+  Sass
+</div>
+
+
 			 </div>
      </div>
-    <div class="container">
-       <div class="boxx">
-            <h2>Graphic Designing</h2>
-            <div class="tech-listt">
-                <div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735678304/Salman%20Yasin%20Portfolio/Icons/wel8s9myvarl9f8uxu3f.png" alt="React Js">CANVA</div>
-                <div class="tech-itemm"><img src="https://res.cloudinary.com/adeeb-tech-lab/image/upload/v1735675942/Salman%20Yasin%20Portfolio/Icons/voq6rm5v49xfkcwzkdu0.png" alt="CSS">UX/UI Designing</div>
-            </div>
-        </div>
-        
 </section>
-<!-- skills section ends -->
-	
-	
-<!-- education section starts -->
-<section class="education" id="education">
+<!-- projects section starts -->
+<section class="projects" id="projects" aria-label="Projects section">
+  <h2 class="heading"><i class="fas fa-laptop-code"></i> My <span>Projects</span></h2>
 
-  <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
+  <div class="box-container">
 
-    <p class="qoute">.</p>
-
-    <div class="box-container">
-
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="assets/images/dps.webp" alt="">
-        </div>
-        <div class="content">
-        <h3>Matric</h3>
-        <p>Dunyapur Public School Dunyapur</p>
-			<p><b>BOARD:</b> B.I.S.E Multan</p>
-			<p><b>GRADE:</b> A+</p>
-        <h4>2022 | Completed</h4>
-        </div>
-    </div>
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="assets/images/APC.webp" alt="">
-        </div>
-        <div class="content">
-        <h3>FSC</h3>
-        <p>Army Public School and College,Murree</p>
-			<p><b>BOARD:</b> F.B.I.S.E </p>
-			<p><b>GRADE:</b> A+</p>
-        <h4>2024 | Completed</h4>
-        </div>
-    </div>
-
-     
-
-    <div class="box">
-      <div class="image">
-      <img draggable="false" src="https://i0.wp.com/jaamiah.com/wp-content/uploads/2019/01/Islamia-University-of-Bahawalpur-Abbasia-Campus-Old-Campus.jpg?fit=945%2C477&ssl=1" alt="">
-      </div>
+    <div class="box tilt">
+      <img draggable="false" src="./assets/images/projects/project-commerce.png" alt="E-Commerce Platform">
       <div class="content">
-      <h3> BS. Computer Science </h3>
-      <p> Islamia University of Bahawalpur</p>
-		  <p><b>BOARD:</b> IUB BWP </p>
-		  <p><b>CGPA:</b> 3.50</p>
-      <h4> 2024-2028 | Not Completed</h4>
+        <div class="tag">
+          <h3>E-Commerce Platform</h3>
+        </div>
+        <div class="desc">
+          <p>A modern React-based e-commerce platform built with Vite, featuring a sleek product grid and shopping cart.</p>
+          <div class="btns">
+            <a href="https://e-commerce-alpha-murex.vercel.app" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> Live Demo</a>
+            <a href="https://github.com/Alroba25/E-Commerce" class="btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
       </div>
     </div>
 
-</div>
+    <div class="box tilt">
+      <img draggable="false" src="./assets/images/projects/project-movies.png" alt="Movies Full-Stack App">
+      <div class="content">
+        <div class="tag">
+          <h3>Movies Full-Stack App</h3>
+        </div>
+        <div class="desc">
+          <p>A comprehensive movies application built with Next.js and Prisma, featuring detailed movie info and a cinematic dark theme.</p>
+          <div class="btns">
+            <a href="https://movies-app-full-stack.vercel.app" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> Live Demo</a>
+            <a href="https://github.com/Alroba25/movies-_app_full_Stack" class="btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="box tilt">
+      <img draggable="false" src="./assets/images/projects/project-todo.png" alt="Todo App (Next.js)">
+      <div class="content">
+        <div class="tag">
+          <h3>Todo App (Next.js)</h3>
+        </div>
+        <div class="desc">
+          <p>A powerful task management application built with Next.js and TypeScript, designed for high-efficiency productivity.</p>
+          <div class="btns">
+            <a href="https://todo-app-with-next.vercel.app" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> Live Demo</a>
+            <a href="https://github.com/Alroba25/Todo-App-With-Next" class="btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="viewall">
+    <a href="https://github.com/Alroba25" class="btn" target="_blank"><span>View All</span>
+      <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
 </section>
-<!-- education section ends -->
-
-
-<!-- work project section starts -->
-<section class="work">
-
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
-
-  
-	<section class="proj-wrapper">
-       <div class="hamza-card-proj">
-    <div class="logo-proj">
-      <img src="assets/images/logo.jpeg" alt="Logo">
-    </div>
-    <h2 class="title-proj">TaskMate App</h2>
-    <div class="services-proj">
-      <a href="https://taskmateapp.vercel.app/"><span class="check">✔</span>Website</a>
-     </div>
-  </div>
-       <div class="hamza-card-proj">
-    <div class="logo-proj">
-      <img src="assets/images/iub-logo.png" alt="Logo">
-    </div>
-    <h2 class="title-proj">IUB Landing Page</h2>
-    <div class="services-proj">
-      <a href="https://iub-landing-page.vercel.app/"><span class="check">✔</span>Website</a>
-     </div>
-  </div>
-       <div class="hamza-card-proj">
-    <div class="logo-proj">
-      <img src="assets/images/fairelogo.png" alt="Logo">
-    </div>
-    <h2 class="title-proj">Tech Store</h2>
-    <div class="services-proj">
-      <a href="https://tech-lab-website.vercel.app/"><span class="check">✔</span>Website</a>
-     </div>
-  </div>
-       <div class="hamza-card-proj">
-    <div class="logo-proj">
-      <img src="assets/images/ComputerCourseslogo.png" alt="Logo">
-    </div>
-    <h2 class="title-proj">The Computer Courses Bwp</h2>
-    <div class="services-proj">
-      <a href="https://the-computer-courses-bahawalpur.vercel.app/"><span class="check">✔</span>Website</a>
-     </div>
-  </div>
-
-</section>
-
-</section>
-<!-- work project section ends -->
+<!-- projects section ends -->
 
 <!-- experience section starts -->
-<section class="experience" id="experience">
+<section class="experience" id="experience" aria-label="Experience section">
 
   <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
 
@@ -257,7 +228,7 @@
     <div class="container right">
       <div class="content">
         <div class="tag">
-          <h2>Adeeb Technology Lab(Internship)</h2>
+          <h2>ITI InternShip</h2>
         </div>
         <div class="desc">
             <h3>I’m currently doing a web development internship at Adeeb Tech Lab, where I’m building real projects and sharpening my frontend and backend skills.</h3>
@@ -283,7 +254,7 @@
     <div class="container right">
       <div class="content">
         <div class="tag">
-          <h2>Course from Coursera</h2>
+          <h2>NTI InternShip</h2>
         </div>
         <div class="desc">
             <h3>I completed a web development course focused on HTML, CSS, and JavaScript, where I learned how to build responsive and interactive websites</h3>
@@ -293,68 +264,17 @@
     </div>
 </div>
 
-</section>
-<!-- experience section ends -->
-			
-			
-<section class="skills" id="Achievements">
-  <h2 class="heading"><i class="fas fa-trophy"></i> Achievements & <span>CERTIFICATE</span></h2>
-
-  <div class="achievement-wrapper">
-    <div class="grid">
-     <div class="card" onclick="openPreview(this)">
-        <img src="assets/images/Certificate 1.jpg" alt="Certificate 1">
-        <div class="card-title">Certificate: Doing a Basic of web development (Coursera) “Dec/2024”</div>
-      </div>
-		
-		<div class="card" onclick="openPreview(this)">
-        <img src="assets/images/Certificate 2.jpg" alt="Certificate 2">
-        <div class="card-title">Certificate of Appreciation: Organizing Digital Marketing Conference 2025 Workshop (The Islamia University of Bahawalpur) “Nov 2025”</div>
-      </div>
-		
-		<div class="card" onclick="openPreview(this)">
-        <img src="assets/images/Certificate 3.jpg" alt="Certificate 3">
-        <div class="card-title">Certificate of Appreciation:I am a Web Developer Intern at Adeeb Technology Lab, gaining hands-on experience in modern web technologies “2025-2026”</div>
-      </div>
-		
-		
-		
-    </div>
-
-    <div class="preview-overlay" id="preview">
-      <span class="close-btn" onclick="closePreview()">×</span>
-      <img src="" alt="Preview">
-    </div>
-  </div>
-	
-	<script>
-  function openPreview(card) {
-    const imgSrc = card.querySelector("img").src;
-    const preview = document.getElementById("preview");
-    preview.querySelector("img").src = imgSrc;
-    preview.style.display = "flex";
-  }
-
-  function closePreview() {
-    document.getElementById("preview").style.display = "none";
-  }
-</script>
-	
-</section>
-			
-			
-			
-			
-<section class="contact" id="contact">
+</section>			
+<section class="contact" id="contact" aria-label="Contact section">
   <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
 
   <div class="container">
     <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assets/images/contact1.png" alt="">
+      <div class="image-box" aria-hidden="true">
+        <img draggable="false" src="./assets/images/contact1.png" alt="Contact illustration">
       </div>
 
-      <form id="contact-form" action="" method="POST">
+      <form id="contact-form" action="" method="POST" aria-label="Contact form">
         <!-- Required hidden fields -->
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
@@ -362,26 +282,30 @@
 
         <div class="form-group">
           <div class="field">
-            <input type="text" name="name" placeholder="Name" required>
-            <i class='fas fa-user'></i>
+            <label for="name" class="sr-only">Name</label>
+            <input type="text" id="name" name="name" placeholder="Name" required aria-label="Your name">
+            <i class='fas fa-user' aria-hidden="true"></i>
           </div>
           <div class="field">
-            <input type="email" name="email" placeholder="Email" required>
-            <i class='fas fa-envelope'></i>
+            <label for="email" class="sr-only">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email" required aria-label="Your email">
+            <i class='fas fa-envelope' aria-hidden="true"></i>
           </div>
           <div class="field">
-            <input type="text" name="phone" placeholder="Phone">
-            <i class='fas fa-phone-alt'></i>
+            <label for="phone" class="sr-only">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone" aria-label="Your phone number">
+            <i class='fas fa-phone-alt' aria-hidden="true"></i>
           </div>
           <div class="message">
-            <textarea name="message" placeholder="Message" required></textarea>
-            <i class="fas fa-comment-dots"></i>
+            <label for="message" class="sr-only">Message</label>
+            <textarea id="message" name="message" placeholder="Message" required aria-label="Your message"></textarea>
+            <i class="fas fa-comment-dots" aria-hidden="true"></i>
           </div>
         </div>
 
         <div class="button-area">
-          <button type="submit">
-            Submit <i class="fa fa-paper-plane"></i>
+          <button type="submit" aria-label="Submit contact form">
+            Submit <i class="fa fa-paper-plane" aria-hidden="true"></i>
           </button>
         </div>
       </form>
@@ -392,51 +316,69 @@
 <!-- contact section ends -->
 
 <!-- footer section starts -->
-<section class="footer">
+<footer class="footer" role="contentinfo">
 
   <div class="box-container">
 
       <div class="box">
-          <h3>Hamza Zakriya</h3>
+          <h3>Mohamed Alrob3</h3>
           <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br/> <br/> Keep Rising. Connect with me over live chat!</p>
       </div>
 
       <div class="box">
           <h3>quick links</h3>
-          <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-          <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-          <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-          <a href="#Achievements"><i class="fas fa-chevron-circle-right"></i> Achievements</a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+          <nav aria-label="Footer navigation">
+            <a href="#home" aria-label="Go to home section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> home</a>
+            <a href="#about" aria-label="Go to about section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> about</a>
+            <a href="#skills" aria-label="Go to skills section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> skills</a>
+            <a href="#education" aria-label="Go to education section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> education</a>
+            <a href="#Achievements" aria-label="Go to achievements section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> Achievements</a>
+            <a href="#experience" aria-label="Go to experience section"><i class="fas fa-chevron-circle-right" aria-hidden="true"></i> experience</a>
+          </nav>
       </div>
 
       <div class="box">
           <h3>contact info</h3>
-          <p> <i class="fas fa-phone"></i>+92 317 5161 053</p>
-          <p> <i class="fas fa-envelope"></i>hamzahoon022gmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i>Dunyapur, Pakistan</p>
-          <div class="share">
+          <address>
+            <p><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+201070072878" aria-label="Call me">+201070072878</a></p>
+            <p><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:mohamedadelar23@gmail.com" aria-label="Email me">mohamedadelar23@gmail.com</a></p>
+            <p><i class="fas fa-map-marked-alt" aria-hidden="true"></i>Cairo, Egypt</p>
+          </address>
+          <div class="share" role="list">
 
-              <a href="" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-              <a href="https://github.com/hamzazkriya02" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-              <a href="hamzahoon02@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
-              <a href="" class="fab fa-twitter" aria-label="Twitter" target="_blank"></a>
-              <a href="" class="fab fa-telegram-plane" aria-label="Telegram" target="_blank"></a>
+              <a href="https://www.linkedin.com/in/alrob3" class="fab fa-linkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer"></a>
+              <a href="https://github.com/Alroba25" class="fab fa-github" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer"></a>
+              <a href="mailto:mohamedadelar23@gmail.com" class="fas fa-envelope" aria-label="Send email" target="_blank" rel="noopener noreferrer"></a>
+              <a href="" class="fab fa-twitter" aria-label="Twitter profile" target="_blank" rel="noopener noreferrer"></a>
+              <a href="" class="fab fa-telegram-plane" aria-label="Telegram profile" target="_blank" rel="noopener noreferrer"></a>
           </div>
       </div>
   </div>
 
-  <!-- <h1 class="credit">Hamza Zakriya <i class="fa fa-heart pulse"></i> by <a href=""> HZ</a></h1> -->
-        <h1 class="credit">Crafted by Hamza Zakriya <i class="fa fa-heart pulse"></i> powered by <a href="">HZ</a></h1>
+        <p class="credit">Crafted by Mohamed Alrob3 <i class="fa fa-heart pulse" aria-label="love"></i> powered by <a href="#" aria-label="Portfolio creator">MA</a></p>
 
-</section>
+</footer>
 <!-- footer section ends -->
 
 
 <!-- scroll top btn -->
-<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
+<a href="#home" aria-label="Scroll to top" class="fas fa-angle-up" id="scroll-top" role="button"></a>
 <!-- scroll back to top -->
+
+<!-- Screen reader only class -->
+<style>
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+</style>
 
 
 <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
