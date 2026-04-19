@@ -396,7 +396,6 @@ $(document).ready(function () {
   }
 
   // ===== PERFORMANCE OPTIMIZATION =====
-  // Lazy load images
   if ("IntersectionObserver" in window) {
     const imageObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
@@ -415,20 +414,6 @@ $(document).ready(function () {
       imageObserver.observe(img);
     });
   }
-
-  // ===== CONSOLE MESSAGE =====
-  console.log(
-    "%c👋 Hello Developer!",
-    "font-size: 20px; font-weight: bold; color: #6366f1;",
-  );
-  console.log(
-    "%cInterested in my work? Let's connect!",
-    "font-size: 14px; color: #64748b;",
-  );
-  console.log(
-    "%cGitHub: https://github.com/Alroba25",
-    "font-size: 12px; color: #10b981;",
-  );
 });
 
 // ===== CSS ANIMATION FOR NOTIFICATIONS =====
