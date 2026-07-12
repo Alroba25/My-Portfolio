@@ -42,7 +42,7 @@ export default function Home() {
       <Link 
         href="#home"
         aria-label="Scroll to top"
-        className={`fixed bottom-[1.5rem] right-[2rem] z-50 bg-primary text-white p-3 rounded-[0.5rem] text-3xl shadow-lg transition-all duration-300 hover:bg-primary-dark ${showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10 pointer-events-none"}`}
+        className={`fixed bottom-6 right-8 z-50 bg-primary text-white p-3 rounded-lg text-3xl shadow-lg transition-all duration-300 hover:bg-primary-dark ${showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10 pointer-events-none"}`}
       >
         <FaAngleUp />
       </Link>
