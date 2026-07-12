@@ -35,6 +35,14 @@ export function Projects() {
       live: "https://todo-app-with-next.vercel.app",
       github: "https://github.com/Alroba25/Todo-App-With-Next",
     },
+    {
+      title: "Darsfiy (platfrom for learning)",
+      desc: "A powerful learning platform built with Next.js and TypeScript, designed for high-efficiency productivity.",
+      image: "/assets/images/projects/DarsfiyCoverCourse.png",
+      live: "https://darsfiy.vercel.app",
+      github:
+        "https://github.com/Alroba25/Full-Stack-E-Learning-Platform-Client-Side",
+    },
   ];
 
   return (
