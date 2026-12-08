@@ -10,7 +10,9 @@ export const metadata: Metadata = {
     "Mohamed Alrob3, portfolio, full stack developer, GDG On Campus Obour, leader, organizer, next.js, react, typescript, node.js",
   authors: [{ name: "Mohamed Alrob3" }],
   icons: {
-    icon: "/assets/images/favicon.png",
+    icon: "/assets/images/web-icon.png?v=3",
+    shortcut: "/assets/images/web-icon.png?v=3",
+    apple: "/assets/images/web-icon.png?v=3",
   },
 };
 
