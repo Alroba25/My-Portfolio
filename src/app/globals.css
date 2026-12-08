@@ -6,6 +6,7 @@
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-pixel: "Silkscreen", ui-monospace, monospace;
 
   --color-canvas: var(--bg-canvas);
   --color-surface: var(--bg-surface);
@@ -162,4 +163,9 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }

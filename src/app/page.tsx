@@ -17,6 +17,8 @@ import {
   Magnetic,
   ScrollProgress,
 } from "@/components/UI/MotionPrimitives";
+import { PixelSplash } from "@/components/PixelLoader";
+import { PixelGuide } from "@/components/PixelGuide";
 
 export default function Home() {
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -32,6 +34,7 @@ export default function Home() {
 
   return (
     <div className="relative min-h-screen">
+      <PixelSplash />
       <ScrollProgress />
       <AmbientBackground />
       <Navbar />
@@ -46,6 +49,9 @@ export default function Home() {
       </main>
 
       <Footer />
+
+      {/* Interactive Scroll-Following Pixel Character Guide */}
+      <PixelGuide />
 
       {/* Magnetic Floating Back-to-Top Orb */}
       <AnimatePresence>
