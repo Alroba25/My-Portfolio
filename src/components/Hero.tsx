@@ -152,7 +152,7 @@ export function Hero() {
                 <FaArrowRight className="text-xs transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
               <Button
-                href="/assets/Alroba Resume.pdf"
+                href="/assets/Mohamed_Adel_Alroba_Full_Stack_CV_Updated"
                 variant="outline"
                 target="_blank"
                 rel="noopener noreferrer"
