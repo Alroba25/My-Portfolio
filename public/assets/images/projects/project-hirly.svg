@@ -1,0 +1,133 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-hirly" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060910"/>
+      <stop offset="55%" stop-color="#0B121D"/>
+      <stop offset="100%" stop-color="#070E11"/>
+    </linearGradient>
+    <radialGradient id="glow-teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 140) rotate(35) scale(560 400)">
+      <stop stop-color="#00E5A3" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00E5A3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 660) rotate(-145) scale(560 400)">
+      <stop stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hirly-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5A3"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bg-hirly)"/>
+  <rect width="1280" height="800" fill="url(#glow-teal)"/>
+  <rect width="1280" height="800" fill="url(#glow-cyan)"/>
+
+  <!-- Subtle Grid -->
+  <g opacity="0.06" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 160H1280M0 320H1280M0 480H1280M0 640H1280"/>
+    <path d="M256 0V800M512 0V800M768 0V800M1024 0V800"/>
+  </g>
+
+  <!-- Main Window Frame -->
+  <rect x="64" y="56" width="1152" height="688" rx="28" fill="#0C1018" fill-opacity="0.93" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Top Navigation Bar inside Mockup -->
+  <rect x="64" y="56" width="1152" height="76" rx="28" fill="#111723"/>
+  <rect x="64" y="106" width="1152" height="26" fill="#111723"/>
+  <line x1="64" y1="132" x2="1216" y2="132" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- Hirly Brand -->
+  <rect x="96" y="74" width="40" height="40" rx="12" fill="url(#hirly-grad)"/>
+  <text x="116" y="101" text-anchor="middle" fill="#05080F" font-family="system-ui, sans-serif" font-size="20" font-weight="800">H</text>
+  <text x="150" y="101" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Hirly</text>
+
+  <g fill="#8E9AAE" font-family="system-ui, sans-serif" font-size="14" font-weight="500">
+    <text x="310" y="99" fill="#00E5A3" font-weight="700">Find Jobs</text>
+    <text x="414" y="99">Companies</text>
+    <text x="530" y="99">Candidates</text>
+    <text x="646" y="99">Interviews</text>
+  </g>
+
+  <rect x="1032" y="75" width="152" height="38" rx="19" fill="url(#hirly-grad)"/>
+  <text x="1108" y="99" text-anchor="middle" fill="#05080F" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Post a Role</text>
+
+  <!-- Hero Search Strip inside Hirly -->
+  <text x="96" y="186" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Discover Top Tech Roles &amp; Talent</text>
+  <text x="96" y="212" fill="#8E9AAE" font-family="monospace" font-size="12">SMART RECRUITMENT · FAST MATCHING · DIRECT APPLICATIONS</text>
+
+  <!-- Search Pill -->
+  <rect x="96" y="234" width="1088" height="60" rx="18" fill="#141B29" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="128" cy="264" r="8" stroke="#00E5A3" stroke-width="2.5"/>
+  <text x="150" y="269" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">Search Full-Stack Developer, Next.js Engineer, UI Designer...</text>
+  <rect x="870" y="246" width="140" height="36" rx="12" fill="#0D121D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="940" y="269" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="12">Remote / Hybrid</text>
+  <rect x="1024" y="244" width="146" height="40" rx="12" fill="url(#hirly-grad)"/>
+  <text x="1097" y="269" text-anchor="middle" fill="#05080F" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Search Roles</text>
+
+  <!-- 2x2 Job Cards Grid -->
+  <!-- Card 1 -->
+  <rect x="96" y="318" width="530" height="190" rx="22" fill="#131926" stroke="#00E5A3" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="122" y="344" width="48" height="48" rx="14" fill="#00E5A3" fill-opacity="0.15"/>
+  <text x="146" y="375" text-anchor="middle" fill="#00E5A3" font-family="monospace" font-size="18" font-weight="700">FS</text>
+  <text x="186" y="366" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Senior Full-Stack Engineer</text>
+  <text x="186" y="388" fill="#8E9AAE" font-family="monospace" font-size="12">CloudScale Labs · Remote</text>
+  <rect x="518" y="346" width="84" height="26" rx="13" fill="#00E5A3" fill-opacity="0.18"/>
+  <text x="560" y="363" text-anchor="middle" fill="#00E5A3" font-family="monospace" font-size="11" font-weight="700">98% MATCH</text>
+
+  <rect x="122" y="416" width="82" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="163" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Next.js</text>
+  <rect x="214" y="416" width="96" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="262" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">TypeScript</text>
+  <rect x="320" y="416" width="84" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="362" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Node.js</text>
+
+  <text x="122" y="484" fill="#F4F4F6" font-family="monospace" font-size="16" font-weight="700">$95k – $125k / yr</text>
+  <rect x="488" y="458" width="114" height="34" rx="17" fill="#00E5A3"/>
+  <text x="545" y="479" text-anchor="middle" fill="#05080F" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Apply Now</text>
+
+  <!-- Card 2 -->
+  <rect x="654" y="318" width="530" height="190" rx="22" fill="#131926" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="680" y="344" width="48" height="48" rx="14" fill="#38BDF8" fill-opacity="0.16"/>
+  <text x="704" y="375" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="700">FE</text>
+  <text x="744" y="366" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Lead Frontend Architect</text>
+  <text x="744" y="388" fill="#8E9AAE" font-family="monospace" font-size="12">NovaTech Studio · Cairo / Hybrid</text>
+  <rect x="1076" y="346" width="84" height="26" rx="13" fill="#38BDF8" fill-opacity="0.18"/>
+  <text x="1118" y="363" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">95% MATCH</text>
+
+  <rect x="680" y="416" width="76" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="718" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">React</text>
+  <rect x="766" y="416" width="90" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="811" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Tailwind</text>
+  <rect x="866" y="416" width="82" height="28" rx="14" fill="#0C111C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="907" y="434" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Motion</text>
+
+  <text x="680" y="484" fill="#F4F4F6" font-family="monospace" font-size="16" font-weight="700">$80k – $105k / yr</text>
+  <rect x="1046" y="458" width="114" height="34" rx="17" fill="#1D273B" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <text x="1103" y="479" text-anchor="middle" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">View Role</text>
+
+  <!-- Bottom Pipeline Summary Card -->
+  <rect x="96" y="532" width="1088" height="178" rx="22" fill="#131926" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="128" y="574" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Hiring Pipeline Overview</text>
+  <text x="128" y="596" fill="#8E9AAE" font-family="monospace" font-size="11">HIRLYPROJECT.VERCEL.APP · REALTIME APPLICANT TRACKING</text>
+
+  <!-- 4 Pipeline Stages -->
+  <g>
+    <rect x="128" y="618" width="236" height="68" rx="16" fill="#0D121D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="150" y="646" fill="#8E9AAE" font-family="monospace" font-size="11">APPLIED</text>
+    <text x="150" y="672" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="800">248 Candidates</text>
+
+    <rect x="384" y="618" width="236" height="68" rx="16" fill="#0D121D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="406" y="646" fill="#38BDF8" font-family="monospace" font-size="11">SHORTLISTED</text>
+    <text x="406" y="672" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="800">64 Profiles</text>
+
+    <rect x="640" y="618" width="236" height="68" rx="16" fill="#0D121D" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="662" y="646" fill="#B8FF00" font-family="monospace" font-size="11">INTERVIEWS</text>
+    <text x="662" y="672" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="800">19 Scheduled</text>
+
+    <rect x="896" y="618" width="256" height="68" rx="16" fill="#00E5A3" fill-opacity="0.12" stroke="#00E5A3" stroke-opacity="0.3"/>
+    <text x="918" y="646" fill="#00E5A3" font-family="monospace" font-size="11">HIRED THIS MONTH</text>
+    <text x="918" y="672" fill="#00E5A3" font-family="system-ui, sans-serif" font-size="22" font-weight="800">12 Offers Accepted</text>
+  </g>
+</svg>

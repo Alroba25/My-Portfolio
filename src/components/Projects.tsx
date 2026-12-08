@@ -1,150 +1,193 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { FaLaptopCode, FaEye, FaGithub, FaArrowRight } from "react-icons/fa";
+import { FaGithub, FaArrowUp, FaArrowRight } from "react-icons/fa";
+import { SectionHeader, SpotlightCard } from "./UI/MotionPrimitives";
 import Button from "./UI/Button";
 
-const Tilt = dynamic(() => import("react-parallax-tilt"), { ssr: false });
+const projects = [
+  {
+    index: "01",
+    title: "Elsory Store System",
+    desc: "A complete full-stack store management and e-commerce system engineered for seamless inventory tracking, product catalog management, order workflows, and responsive storefront operations.",
+    image: "/assets/images/projects/project-elsory.svg",
+    live: "https://elsory-store-three.vercel.app",
+    github: "https://github.com/Alroba25/Elsory_Store_System",
+    tags: ["Full-Stack", "Store System", "Inventory", "E-Commerce"],
+  },
+  {
+    index: "02",
+    title: "Hirly — Talent & Hiring Platform",
+    desc: "A modern full-stack recruitment and hiring platform built to connect talent with opportunities through streamlined job discovery, smart filtering, and intuitive application workflows.",
+    image: "/assets/images/projects/project-hirly.svg",
+    live: "https://hirlyproject.vercel.app",
+    github: "https://github.com/Alroba25/Hirly-Project",
+    tags: ["Full-Stack", "Hiring Platform", "TypeScript", "Modern UI"],
+  },
+  {
+    index: "03",
+    title: "Darsfiy — E-Learning Platform",
+    desc: "A full-stack learning platform engineered with Next.js and TypeScript, delivering structured course experiences, modern UI flows, and high-efficiency student workflows.",
+    image: "/assets/images/projects/DarsfiyCoverCourse.png",
+    live: "https://darsfiy.vercel.app",
+    github:
+      "https://github.com/Alroba25/Full-Stack-E-Learning-Platform-Client-Side",
+    tags: ["Next.js", "TypeScript", "Full-Stack", "Tailwind"],
+  },
+  {
+    index: "04",
+    title: "Movies Full-Stack App",
+    desc: "A comprehensive cinematic movies platform built with Next.js and Prisma, featuring rich movie discovery, detailed metadata views, and an immersive dark interface.",
+    image: "/assets/images/projects/project-movies.png",
+    live: "https://movies-app-full-stack.vercel.app",
+    github: "https://github.com/Alroba25/movies-_app_full_Stack",
+    tags: ["Next.js", "Prisma", "Full-Stack", "UI/UX"],
+  },
+  {
+    index: "05",
+    title: "E-Commerce Platform",
+    desc: "A modern React-based commerce storefront powered by Vite, featuring responsive product catalogs, dynamic cart management, and clean checkout interactions.",
+    image: "/assets/images/projects/project-commerce.png",
+    live: "https://e-commerce-alpha-murex.vercel.app",
+    github: "https://github.com/Alroba25/E-Commerce",
+    tags: ["React", "Vite", "State Management", "Responsive"],
+  },
+  {
+    index: "06",
+    title: "Todo App — Productivity Suite",
+    desc: "A fast, keyboard-friendly task management application crafted with Next.js and TypeScript for streamlined daily execution and zero-friction productivity.",
+    image: "/assets/images/projects/project-todo.png",
+    live: "https://todo-app-with-next.vercel.app",
+    github: "https://github.com/Alroba25/Todo-App-With-Next",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+  },
+];
+
 export function Projects() {
-  const fadeInUp = {
-    hidden: { opacity: 0, y: 30 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
-  };
-
-  const projects = [
-    {
-      title: "E-Commerce Platform",
-      desc: "A modern React-based e-commerce platform built with Vite, featuring a sleek product grid and shopping cart.",
-      image: "/assets/images/projects/project-commerce.png",
-      live: "https://e-commerce-alpha-murex.vercel.app",
-      github: "https://github.com/Alroba25/E-Commerce",
-    },
-    {
-      title: "Movies Full-Stack App",
-      desc: "A comprehensive movies application built with Next.js and Prisma, featuring detailed movie info and a cinematic dark theme.",
-      image: "/assets/images/projects/project-movies.png",
-      live: "https://movies-app-full-stack.vercel.app",
-      github: "https://github.com/Alroba25/movies-_app_full_Stack",
-    },
-    {
-      title: "Todo App (Next.js)",
-      desc: "A powerful task management application built with Next.js and TypeScript, designed for high-efficiency productivity.",
-      image: "/assets/images/projects/project-todo.png",
-      live: "https://todo-app-with-next.vercel.app",
-      github: "https://github.com/Alroba25/Todo-App-With-Next",
-    },
-    {
-      title: "Darsfiy (platfrom for learning)",
-      desc: "A powerful learning platform built with Next.js and TypeScript, designed for high-efficiency productivity.",
-      image: "/assets/images/projects/DarsfiyCoverCourse.png",
-      live: "https://darsfiy.vercel.app",
-      github:
-        "https://github.com/Alroba25/Full-Stack-E-Learning-Platform-Client-Side",
-    },
-  ];
-
   return (
     <section
       id="projects"
-      className="projects pt-32 pb-16 px-[5%] md:px-[9%] min-h-screen"
+      className="py-24 md:py-32 px-5 sm:px-8 lg:px-12 relative"
     >
-      <motion.h2
-        className="heading"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        variants={fadeInUp}
-      >
-        <div className="flex items-center justify-center gap-3">
-          <div className="w-10 h-1 text-primary flex items-center justify-center">
-            <FaLaptopCode />
-          </div>
-          My <span>Projects</span>
-        </div>
-      </motion.h2>
+      <div className="mx-auto max-w-6xl">
+        <SectionHeader
+          index="03"
+          eyebrow="Selected Work"
+          title="Featured"
+          highlight="Projects."
+          description="Production-ready full-stack systems and web applications engineered for performance, scalability, and clean UX."
+        />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 mt-12">
-        {projects.map((project, idx) => (
-          <motion.div
-            key={project.title}
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.5, delay: idx * 0.2 }}
-          >
-            <Tilt
-              tiltMaxAngleX={10}
-              tiltMaxAngleY={10}
-              scale={1.02}
-              transitionSpeed={400}
-              className="h-full"
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">
+          {projects.map((project, idx) => (
+            <motion.div
+              key={project.title}
+              initial={{ opacity: 0, y: 32 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{
+                duration: 0.65,
+                delay: (idx % 2) * 0.1,
+                ease: [0.22, 1, 0.36, 1],
+              }}
             >
-              <div className="relative group rounded-3xl overflow-hidden bg-card backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-primary/10 h-full flex flex-col">
-                <div className="relative h-64 overflow-hidden">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-110 group-hover:rotate-1"
-                  />
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <SpotlightCard className="group h-full flex flex-col p-4 sm:p-5">
+                {/* Browser-Framed Image Preview */}
+                <div className="relative overflow-hidden rounded-2xl border border-border-subtle bg-surface-elevated">
+                  {/* Minimal Window Dots Bar */}
+                  <div className="flex items-center justify-between px-4 py-2.5 border-b border-border-subtle bg-surface/90">
+                    <div className="flex items-center gap-1.5">
+                      <span className="h-2.5 w-2.5 rounded-full bg-red-400/70" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-amber-400/70" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/70" />
+                    </div>
+                    <span className="font-mono text-[11px] text-muted">
+                      PROJECT // {project.index}
+                    </span>
+                  </div>
+
+                  <div className="relative aspect-16/10 w-full overflow-hidden">
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      unoptimized={project.image.endsWith(".svg")}
+                    />
+                    <div className="absolute inset-0 bg-linear-to-t from-obsidian/70 via-obsidian/10 to-transparent opacity-60 group-hover:opacity-25 transition-opacity duration-500" />
+                  </div>
                 </div>
 
-                <div className="p-8 flex-1 flex flex-col relative z-10 bg-transparent transition-all">
-                  <h3 className="text-2xl font-bold text-dark mb-4">
+                {/* Content */}
+                <div className="flex flex-1 flex-col pt-6 px-2 pb-2">
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full border border-border-subtle bg-surface-elevated/80 px-3 py-1 font-mono text-[11px] text-muted"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <h3 className="font-display text-2xl font-bold text-ink group-hover:text-accent transition-colors duration-300 mb-3">
                     {project.title}
                   </h3>
-                  <p className="text-light text-lg mb-8 flex-1">
+
+                  <p className="text-muted text-sm sm:text-base leading-relaxed mb-7 flex-1">
                     {project.desc}
                   </p>
 
-                  <div className="flex flex-wrap gap-4 mt-auto">
-                    <Button
+                  {/* Action Links */}
+                  <div className="flex items-center gap-3 pt-4 border-t border-border-subtle">
+                    <a
                       href={project.live}
-                      styleType="btn-primary"
-                      className="flex-1 max-w-[180px] gap-2 px-5 py-2.5 text-sm whitespace-nowrap"
                       target="_blank"
                       rel="noopener noreferrer"
+                      className="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-accent text-obsidian px-5 py-2.5 font-display font-semibold text-sm hover:shadow-[0_0_24px_var(--glow-accent)] transition-all duration-300"
                     >
-                      <FaEye /> Live Demo
-                    </Button>
-                    <Button
+                      <span>Live Demo</span>
+                      <FaArrowUp className="rotate-45 text-xs" />
+                    </a>
+                    <a
                       href={project.github}
-                      styleType="btn-primary"
-                      className="flex-1 max-w-[180px] gap-2 px-5 py-2.5 text-sm whitespace-nowrap"
                       target="_blank"
                       rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 rounded-full border border-border-subtle bg-surface-elevated/80 text-ink px-5 py-2.5 font-display font-semibold text-sm hover:border-accent/60 hover:text-accent transition-all duration-300"
                     >
-                      <FaGithub /> GitHub Repo
-                    </Button>
+                      <FaGithub className="text-base" />
+                      <span>Code</span>
+                    </a>
                   </div>
                 </div>
-              </div>
-            </Tilt>
-          </motion.div>
-        ))}
-      </div>
+              </SpotlightCard>
+            </motion.div>
+          ))}
+        </div>
 
-      <motion.div
-        className="flex justify-center mt-16"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        variants={fadeInUp}
-      >
-        <Button
-          href="https://github.com/Alroba25"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="px-10 py-4 text-xl gap-3"
+        {/* View All CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mt-14 flex justify-center"
         >
-          <span>View All</span>
-          <FaArrowRight className="text-sm" />
-        </Button>
-      </motion.div>
+          <Button
+            href="https://github.com/Alroba25"
+            variant="outline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FaGithub className="text-base" />
+            <span>Explore All Repositories on GitHub</span>
+            <FaArrowRight className="text-xs transition-transform duration-300 group-hover:translate-x-1" />
+          </Button>
+        </motion.div>
+      </div>
     </section>
   );
 }

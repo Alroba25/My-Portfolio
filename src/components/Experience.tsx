@@ -1,106 +1,138 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { FaBriefcase } from "react-icons/fa";
+import { useRef } from "react";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { SectionHeader, SpotlightCard } from "./UI/MotionPrimitives";
+
+const experiences = [
+  {
+    index: "01",
+    title: "GDG On Campus Obour",
+    badge: "Leader & Organizer",
+    role: "Currently leading and organizing GDG On Campus Obour — directing technical vision, organizing developer events and workshops, mentoring student builders, and growing an active campus tech community.",
+    date: "Present",
+    current: true,
+  },
+  {
+    index: "02",
+    title: "Google Developer Groups",
+    badge: "Frontend Leader",
+    role: "Served as a Frontend Leader, spearheading frontend architecture for community projects, mentoring upcoming developers, and delivering hands-on workshops on modern web technologies.",
+    date: "2024 — Present",
+  },
+  {
+    index: "03",
+    title: "ITI Internship",
+    badge: "Full-Stack",
+    role: "Web development internship at Adeeb Tech Lab, building production-grade projects and sharpening end-to-end frontend and backend engineering skills.",
+    date: "2025 — Present",
+  },
+  {
+    index: "04",
+    title: "Fiverr & Upwork",
+    badge: "Freelance Full-Stack",
+    role: "Independent freelance web developer collaborating with clients across global platforms, delivering responsive interfaces, full-stack features, and reliable technical execution.",
+    date: "2025 — Present",
+  },
+  {
+    index: "05",
+    title: "NTI Internship",
+    badge: "Web Foundations",
+    role: "Completed an intensive web development training track focused on HTML, CSS, and JavaScript, building responsive and interactive web applications from the ground up.",
+    date: "2024 — Completed",
+  },
+];
 
 export function Experience() {
-  const fadeInUp = {
-    hidden: { opacity: 0, y: 30 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
-  };
+  const containerRef = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start 75%", "end 70%"],
+  });
 
-  const experiences = [
-    {
-      title: "Google Developer Groups",
-      role: "Served as a Frontend Leader for 3 years, where I spearheaded the frontend development for community projects, mentored upcoming developers, and organized impactful technical workshops on modern web technologies.",
-      date: "2024 - Present",
-    },
-    {
-      title: "ITI InternShip",
-      role: "I’m currently doing a web development internship at Adeeb Tech Lab, where I’m building real projects and sharpening my frontend and backend skills.",
-      date: "2025 - present",
-    },
-    {
-      title: "Fiverr and Upwork",
-      role: "I always like to be a multi-Working person so I’m also a freelancer with a good profile at Fiverr and Upwork though I work a little their but still got the great skill experience to work as a freelancer at any platform.",
-      date: "2025 - present",
-    },
-    {
-      title: "NTI InternShip",
-      role: "I completed a web development course focused on HTML, CSS, and JavaScript, where I learned how to build responsive and interactive websites",
-      date: "2024 - Done",
-    },
-  ];
+  const lineScaleY = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
     <section
       id="experience"
-      className="experience pt-32 pb-16 px-[5%] md:px-[9%] min-h-screen bg-bg-light/30"
+      className="py-24 md:py-32 px-5 sm:px-8 lg:px-12 relative"
     >
-      <motion.h2
-        className="heading"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        variants={fadeInUp}
-      >
-        <div className="flex items-center justify-center gap-3">
-          <div className="w-10 h-1 text-primary flex items-center justify-center">
-            <FaBriefcase />
-          </div>
-          Experience
-        </div>
-      </motion.h2>
+      <div className="mx-auto max-w-5xl">
+        <SectionHeader
+          index="04"
+          eyebrow="Career & Community"
+          title="Experience &"
+          highlight="Leadership."
+          description="Full-stack engineering roles, internships, and leading GDG On Campus Obour."
+        />
 
-      <div className="relative max-w-5xl mx-auto mt-12 py-10 before:content-[''] before:absolute before:w-1 before:bg-primary before:top-0 before:bottom-0 before:left-10 md:before:left-1/2 md:before:-translate-x-1/2">
-        {experiences.map((exp, idx) => {
-          const isLeft = idx % 2 === 0;
-          return (
-            <motion.div
-              key={idx}
-              className={`relative flex items-center justify-between md:justify-normal w-full mb-12 ${isLeft ? "md:flex-row-reverse" : ""}`}
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, delay: idx * 0.2 }}
-            >
-              {/* Timeline Marker */}
-              <div className="absolute left-10 md:left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full z-10 flex justify-center items-center group-hover:scale-110 transition-transform duration-300">
-                {/* Glow Effect */}
-                <div className="absolute inset-0 rounded-full bg-secondary/40 blur-sm animate-pulse"></div>
+        <div ref={containerRef} className="relative pl-8 sm:pl-12">
+          {/* Static Background Spine */}
+          <div className="absolute left-3 sm:left-4 top-2 bottom-2 w-0.5 bg-border-subtle rounded-full" />
 
-                {/* Outer Ring with Gradient */}
-                <div className="relative w-full h-full rounded-full bg-linear-to-b from-secondary to-primary p-[3px] shadow-[0_0_15px_rgba(245,158,11,0.3)]">
-                  {/* Inner Content */}
-                  <div className="w-full h-full rounded-full bg-linear-to-b from-secondary to-primary-dark flex justify-center items-center border border-white/20">
-                    <FaBriefcase className="text-white text-[15px]" />
-                  </div>
-                </div>
-              </div>
+          {/* Scroll-Linked Glowing Accent Spine */}
+          <motion.div
+            style={{ scaleY: lineScaleY }}
+            className="absolute left-3 sm:left-4 top-2 bottom-2 w-0.5 origin-top rounded-full bg-linear-to-b from-accent via-accent-2 to-accent shadow-[0_0_16px_var(--glow-accent)]"
+          />
 
-              {/* Spacer for Desktop */}
-              <div className="hidden md:block w-[45%]"></div>
-
-              <div
-                className={`relative w-[calc(100%-5rem)] ml-20 md:mr-15 md:ml-15 md:w-[45%] bg-linear-to-br from-primary to-primary-dark p-8 rounded-xl shadow-lg transition-all duration-300 group md:text-left ${
-                  isLeft
-                    ? "after:hidden md:after:block after:absolute after:top-1/2 after:-translate-y-1/2 after:-right-[15px] after:border-8 after:border-transparent after:border-l-primary"
-                    : "after:hidden md:after:block after:absolute after:top-1/2 after:-translate-y-1/2 after:-left-[15px] after:border-8 after:border-transparent after:border-r-primary"
-                } before:absolute before:top-1/2 before:-translate-y-1/2 before:-left-[15px] md:before:hidden before:border-8 before:border-transparent before:border-r-primary hover:-translate-y-2 hover:shadow-xl`}
+          <div className="flex flex-col gap-8">
+            {experiences.map((exp, idx) => (
+              <motion.div
+                key={exp.title}
+                initial={{ opacity: 0, x: -24 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{
+                  duration: 0.6,
+                  delay: idx * 0.08,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+                className="relative"
               >
-                <h3 className="text-2xl font-bold mb-2 text-white">
-                  {exp.title}
-                </h3>
-                <p className="text-white/90 text-[1.05rem] font-medium leading-relaxed mb-6">
-                  {exp.role}
-                </p>
-                <span className="inline-block py-1.5 px-4 rounded-lg bg-white/20 text-white font-bold text-sm">
-                  {exp.date}
+                {/* Glowing Node on Spine */}
+                <span className="absolute -left-6.75 sm:-left-10.25 top-8 flex h-5 w-5 items-center justify-center rounded-full border-2 border-accent bg-canvas shadow-[0_0_15px_var(--glow-accent)]">
+                  <span
+                    className={`h-2 w-2 rounded-full bg-accent ${exp.current ? "animate-ping" : ""}`}
+                  />
                 </span>
-              </div>
-            </motion.div>
-          );
-        })}
+
+                <SpotlightCard
+                  className={`p-6 sm:p-8 hover:-translate-y-1 transition-transform duration-300 ${
+                    exp.current ? "border-accent/40" : ""
+                  }`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <div className="flex items-center gap-3">
+                      <span className="font-mono text-xs text-accent">
+                        {exp.index}
+                      </span>
+                      <span className="rounded-full bg-accent/10 border border-accent/25 px-3 py-1 font-mono text-[11px] text-accent">
+                        {exp.badge}
+                      </span>
+                      {exp.current && (
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-accent text-obsidian px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider">
+                          Current
+                        </span>
+                      )}
+                    </div>
+                    <span className="font-mono text-xs text-muted rounded-full border border-border-subtle bg-surface-elevated/70 px-3.5 py-1">
+                      {exp.date}
+                    </span>
+                  </div>
+
+                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-ink mb-3">
+                    {exp.title}
+                  </h3>
+
+                  <p className="text-muted text-sm sm:text-base leading-relaxed">
+                    {exp.role}
+                  </p>
+                </SpotlightCard>
+              </motion.div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

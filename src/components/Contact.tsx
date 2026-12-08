@@ -1,60 +1,30 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  FaHeadset,
-  FaUser,
-  FaEnvelope,
-  FaPhoneAlt,
-  FaCommentDots,
   FaPaperPlane,
   FaSpinner,
+  FaEnvelope,
+  FaPhoneAlt,
+  FaWhatsapp,
+  FaMapMarkerAlt,
+  FaArrowUp,
 } from "react-icons/fa";
+import { SectionHeader, SpotlightCard } from "./UI/MotionPrimitives";
 
 export function Contact() {
-  const inputs = [
-    {
-      id: 1,
-      name: "name",
-      placeholder: "Name",
-      type: "text",
-      icon: FaUser,
-    },
-    {
-      id: 2,
-      name: "email",
-      placeholder: "Email",
-      type: "email",
-      icon: FaEnvelope,
-    },
-    {
-      id: 3,
-      name: "phone",
-      placeholder: "Phone",
-      type: "tel",
-      icon: FaPhoneAlt,
-    },
-    {
-      id: 4,
-      name: "message",
-      placeholder: "Message",
-      type: "textarea",
-      icon: FaCommentDots,
-    },
-  ];
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
   >("idle");
-  const [message, setMessage] = useState("");
+  const [toastMessage, setToastMessage] = useState("");
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
 
     if (!form.checkValidity()) {
-      setMessage("Please fill in all fields correctly.");
+      setToastMessage("Please fill in all fields correctly.");
       setStatus("error");
       setTimeout(() => setStatus("idle"), 5000);
       return;
@@ -71,146 +41,257 @@ export function Contact() {
       });
 
       if (response.ok) {
-        setMessage("Message sent successfully! I'll get back to you soon.");
+        setToastMessage("Message sent! I'll get back to you soon.");
         setStatus("success");
         form.reset();
       } else {
-        setMessage("Something went wrong. Please try again later.");
+        setToastMessage("Something went wrong. Please try again later.");
         setStatus("error");
       }
     } catch {
-      setMessage("Network error. Please check your connection.");
+      setToastMessage("Network error. Please check your connection.");
       setStatus("error");
     } finally {
       setTimeout(() => setStatus("idle"), 5000);
     }
   };
 
+  const quickChannels = [
+    {
+      label: "Email",
+      value: "mohamed.alroba.dev@gmail.com",
+      href: "mailto:mohamed.alroba.dev@gmail.com",
+      icon: FaEnvelope,
+    },
+    {
+      label: "WhatsApp",
+      value: "+20 107 007 2878",
+      href: "https://wa.me/201070072878",
+      icon: FaWhatsapp,
+    },
+    {
+      label: "Phone",
+      value: "+20 107 007 2878",
+      href: "tel:+201070072878",
+      icon: FaPhoneAlt,
+    },
+  ];
+
   return (
     <section
       id="contact"
-      className="contact pt-32 pb-16 px-[5%] md:px-[9%] min-h-screen relative overflow-hidden"
+      className="py-24 md:py-32 px-5 sm:px-8 lg:px-12 relative"
     >
-      <motion.h2
-        className="heading"
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-      >
-        <div className="flex items-center justify-center gap-3">
-          <div className="w-10 h-1 text-primary flex items-center justify-center">
-            <FaHeadset />
-          </div>
-          Get in <span>Touch</span>
-        </div>
-      </motion.h2>
-
       {/* Notification Toast */}
       <AnimatePresence>
         {(status === "success" || status === "error") && (
           <motion.div
-            initial={{ opacity: 0, x: 100 }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: 100 }}
-            className={`fixed top-[100px] right-5 px-8 py-4 rounded-xl z-50 text-white font-medium shadow-xl ${status === "success" ? "bg-emerald-500" : "bg-red-500"}`}
+            initial={{ opacity: 0, y: -20, x: 20 }}
+            animate={{ opacity: 1, y: 0, x: 0 }}
+            exit={{ opacity: 0, y: -20, x: 20 }}
+            className={`fixed top-24 right-5 z-70 rounded-2xl border px-6 py-4 font-mono text-xs sm:text-sm font-medium shadow-2xl backdrop-blur-xl ${
+              status === "success"
+                ? "border-accent/40 bg-surface/95 text-accent"
+                : "border-red-500/40 bg-surface/95 text-red-400"
+            }`}
           >
-            {message}
+            {toastMessage}
           </motion.div>
         )}
       </AnimatePresence>
 
-      <div className="flex flex-col lg:flex-row items-center gap-10 mt-12 bg-card backdrop-blur-md rounded-3xl p-8 md:p-12 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-primary/10 max-w-7xl mx-auto">
-        <motion.div
-          className="flex-1 w-full flex justify-center items-center"
-          initial={{ opacity: 0, x: -50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-        >
-          <div className="relative w-full max-w-md aspect-square drop-shadow-2xl hover:-translate-y-4 transition-transform duration-500">
-            <Image
-              src="/assets/images/contact1.png"
-              alt="Contact illustration"
-              fill
-              sizes="(max-width: 1024px) 100vw, 500px"
-              className="object-contain"
-              draggable="false"
-            />
-          </div>
-        </motion.div>
+      <div className="mx-auto max-w-6xl">
+        <SectionHeader
+          index="05"
+          eyebrow="Get In Touch"
+          title="Let's build something"
+          highlight="Extraordinary."
+          description="Have a project in mind, a leadership opportunity, or just want to connect? Drop a message."
+        />
 
-        <motion.div
-          className="flex-1 w-full"
-          initial={{ opacity: 0, x: 50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-        >
-          <form
-            id="contact-form"
-            action="https://formsubmit.co/mohamed.alroba.dev@gmail.com"
-            method="POST"
-            onSubmit={handleSubmit}
-            className="flex flex-col gap-6 w-full"
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-7">
+          {/* Left Studio Info Column */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="lg:col-span-5 flex flex-col gap-4"
           >
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_template" value="table" />
-            <input
-              type="hidden"
-              name="_subject"
-              value="New Portfolio Message!"
-            />
-
-            {inputs.map((input) => (
-              <div key={input.id} className="relative group">
-                {input.type === "textarea" ? (
-                  <textarea
-                    name={input.name}
-                    placeholder={input.placeholder}
-                    required
-                    className="w-full bg-[#fdfeff] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-primary dark:focus:border-primary focus:bg-white dark:focus:bg-slate-950 text-dark dark:text-white px-14 py-4 rounded-xl outline-none font-medium text-lg transition-all focus:shadow-[0_0_20px_rgba(99,102,241,0.15)] min-h-[150px] resize-y"
-                    id={input.name}
-                  />
-                ) : (
-                  <input
-                    type={input.type}
-                    name={input.name}
-                    placeholder={input.placeholder}
-                    required
-                    className="w-full bg-[#fdfeff] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-primary dark:focus:border-primary focus:bg-white dark:focus:bg-slate-950 text-dark dark:text-white px-14 py-4 rounded-xl outline-none font-medium text-lg transition-all focus:shadow-[0_0_20px_rgba(99,102,241,0.15)]"
-                    id={input.name}
-                  />
-                )}
-                <div
-                  className={`absolute left-5 ${
-                    input.type === "textarea" ? "top-6" : "top-1/2 -translate-y-1/2"
-                  } text-slate-400 dark:text-slate-500 group-focus-within:text-primary transition-colors z-10`}
+            {quickChannels.map((ch) => {
+              const Icon = ch.icon;
+              return (
+                <a
+                  key={ch.label}
+                  href={ch.href}
+                  target={ch.href.startsWith("http") ? "_blank" : undefined}
+                  rel={
+                    ch.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
+                  className="block"
                 >
-                  <input.icon className="text-xl" />
-                </div>
-              </div>
-            ))}
+                  <SpotlightCard className="p-5 sm:p-6 group hover:-translate-y-0.5 transition-transform duration-300">
+                    <div className="flex items-center justify-between gap-4">
+                      <div className="flex items-center gap-4 min-w-0">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-elevated border border-border-subtle text-accent group-hover:bg-accent group-hover:text-obsidian transition-colors duration-300">
+                          <Icon className="text-lg" />
+                        </div>
+                        <div className="min-w-0">
+                          <p className="font-mono text-[11px] uppercase tracking-widest text-muted">
+                            {ch.label}
+                          </p>
+                          <p className="font-display font-semibold text-sm sm:text-base text-ink truncate mt-0.5">
+                            {ch.value}
+                          </p>
+                        </div>
+                      </div>
+                      <FaArrowUp className="rotate-45 text-xs text-muted group-hover:text-accent transition-colors shrink-0" />
+                    </div>
+                  </SpotlightCard>
+                </a>
+              );
+            })}
 
-            <div className="flex justify-end mt-4">
-              <button
-                type="submit"
-                disabled={status === "loading"}
-                className={`btn-primary cursor-pointer text-white rounded-full w-full md:w-auto px-10 py-4 font-bold text-[1.1rem] flex items-center justify-center gap-3 transition-colors shadow-md hover:shadow-lg ${status === "loading" ? "opacity-75 cursor-not-allowed" : ""}`}
+            <SpotlightCard className="p-6 flex-1 flex flex-col justify-between">
+              <div className="flex items-center gap-2.5 text-muted font-mono text-xs uppercase tracking-widest mb-4">
+                <FaMapMarkerAlt className="text-accent" />
+                <span>Base Location</span>
+              </div>
+              <p className="font-display text-xl font-bold text-ink">
+                Cairo, Egypt
+              </p>
+              <p className="text-sm text-muted mt-2 leading-relaxed">
+                Available for remote engineering roles, freelance web products,
+                and frontend consulting worldwide.
+              </p>
+            </SpotlightCard>
+          </motion.div>
+
+          {/* Right Minimal Glass Form */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="lg:col-span-7"
+          >
+            <SpotlightCard className="p-7 sm:p-10 h-full">
+              <form
+                id="contact-form"
+                action="https://formsubmit.co/mohamed.alroba.dev@gmail.com"
+                method="POST"
+                onSubmit={handleSubmit}
+                className="flex flex-col gap-5"
               >
-                {status === "loading" ? (
-                  <>
-                    <FaSpinner className="animate-spin" /> Sending...
-                  </>
-                ) : (
-                  <>
-                    <span>Submit</span>
-                    <FaPaperPlane className="text-sm" />
-                  </>
-                )}
-              </button>
-            </div>
-          </form>
-        </motion.div>
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_template" value="table" />
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New Portfolio Message!"
+                />
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label
+                      htmlFor="name"
+                      className="block font-mono text-[11px] uppercase tracking-widest text-muted mb-2"
+                    >
+                      Your Name
+                    </label>
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="John Doe"
+                      className="w-full rounded-2xl border border-border-subtle bg-surface-elevated/60 px-4 py-3.5 text-sm sm:text-base text-ink placeholder:text-muted/60 outline-none focus:border-accent focus:bg-surface transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      htmlFor="email"
+                      className="block font-mono text-[11px] uppercase tracking-widest text-muted mb-2"
+                    >
+                      Email Address
+                    </label>
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="john@example.com"
+                      className="w-full rounded-2xl border border-border-subtle bg-surface-elevated/60 px-4 py-3.5 text-sm sm:text-base text-ink placeholder:text-muted/60 outline-none focus:border-accent focus:bg-surface transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="phone"
+                    className="block font-mono text-[11px] uppercase tracking-widest text-muted mb-2"
+                  >
+                    Phone Number
+                  </label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="+20 100 000 0000"
+                    className="w-full rounded-2xl border border-border-subtle bg-surface-elevated/60 px-4 py-3.5 text-sm sm:text-base text-ink placeholder:text-muted/60 outline-none focus:border-accent focus:bg-surface transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="message"
+                    className="block font-mono text-[11px] uppercase tracking-widest text-muted mb-2"
+                  >
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    rows={5}
+                    placeholder="Tell me about your project, timeline, or idea..."
+                    className="w-full rounded-2xl border border-border-subtle bg-surface-elevated/60 px-4 py-3.5 text-sm sm:text-base text-ink placeholder:text-muted/60 outline-none focus:border-accent focus:bg-surface transition-all resize-y min-h-35"
+                  />
+                </div>
+
+                <div className="pt-2 flex items-center justify-between flex-wrap gap-4">
+                  <span className="font-mono text-[11px] text-muted">
+                    Typically replies within 24 hours.
+                  </span>
+                  <button
+                    type="submit"
+                    disabled={status === "loading"}
+                    className={`inline-flex items-center justify-center gap-2.5 rounded-full bg-accent text-obsidian px-8 py-3.5 font-display font-bold text-sm sm:text-base hover:shadow-[0_0_30px_var(--glow-accent)] transition-all duration-300 cursor-pointer active:scale-95 ${
+                      status === "loading"
+                        ? "opacity-70 cursor-not-allowed"
+                        : ""
+                    }`}
+                  >
+                    {status === "loading" ? (
+                      <>
+                        <FaSpinner className="animate-spin" />
+                        <span>Sending...</span>
+                      </>
+                    ) : (
+                      <>
+                        <span>Send Message</span>
+                        <FaPaperPlane className="text-xs" />
+                      </>
+                    )}
+                  </button>
+                </div>
+              </form>
+            </SpotlightCard>
+          </motion.div>
+        </div>
       </div>
     </section>
   );

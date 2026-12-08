@@ -1,0 +1,150 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-elsory" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0E1217"/>
+      <stop offset="100%" stop-color="#070B09"/>
+    </linearGradient>
+    <radialGradient id="glow-lime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 130) rotate(135) scale(520 420)">
+      <stop stop-color="#B8FF00" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#B8FF00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 720) rotate(-25) scale(520 380)">
+      <stop stop-color="#00E5A3" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00E5A3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chart-fill" x1="0" y1="360" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8FF00" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#B8FF00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8FF00"/>
+      <stop offset="100%" stop-color="#00E5A3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bg-elsory)"/>
+  <rect width="1280" height="800" fill="url(#glow-lime)"/>
+  <rect width="1280" height="800" fill="url(#glow-emerald)"/>
+
+  <!-- Subtle Grid -->
+  <g opacity="0.06" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 160H1280M0 320H1280M0 480H1280M0 640H1280"/>
+    <path d="M256 0V800M512 0V800M768 0V800M1024 0V800"/>
+  </g>
+
+  <!-- App Shell Container -->
+  <rect x="64" y="56" width="1152" height="688" rx="28" fill="#0E1016" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Left Sidebar -->
+  <rect x="64" y="56" width="236" height="688" rx="28" fill="#12151E"/>
+  <rect x="276" y="56" width="24" height="688" fill="#12151E"/>
+  <line x1="300" y1="56" x2="300" y2="744" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- Brand Logo in Sidebar -->
+  <rect x="92" y="88" width="44" height="44" rx="14" fill="url(#accent-bar)"/>
+  <text x="114" y="117" text-anchor="middle" fill="#050507" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800">ES</text>
+  <text x="150" y="107" fill="#F4F4F6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Elsory Store</text>
+  <text x="150" y="126" fill="#00E5A3" font-family="monospace" font-size="11" letter-spacing="1.5">POS &amp; INVENTORY</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="88" y="164" width="188" height="44" rx="12" fill="#B8FF00" fill-opacity="0.14" stroke="#B8FF00" stroke-opacity="0.35"/>
+  <circle cx="110" cy="186" r="5" fill="#B8FF00"/>
+  <text x="128" y="191" fill="#B8FF00" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Dashboard</text>
+
+  <g fill="#8E8E9E" font-family="system-ui, sans-serif" font-size="14" font-weight="500">
+    <circle cx="110" cy="238" r="4" fill="#525262"/>
+    <text x="128" y="243">Products Catalog</text>
+    <circle cx="110" cy="286" r="4" fill="#525262"/>
+    <text x="128" y="291">Orders &amp; Invoices</text>
+    <circle cx="110" cy="334" r="4" fill="#525262"/>
+    <text x="128" y="339">Stock &amp; Suppliers</text>
+    <circle cx="110" cy="382" r="4" fill="#525262"/>
+    <text x="128" y="387">Customers</text>
+    <circle cx="110" cy="430" r="4" fill="#525262"/>
+    <text x="128" y="435">Sales Reports</text>
+  </g>
+
+  <!-- Live Sync Badge in Sidebar Bottom -->
+  <rect x="88" y="646" width="188" height="72" rx="16" fill="#0B0D13" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="110" cy="672" r="5" fill="#00E5A3"/>
+  <text x="124" y="676" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Store Online</text>
+  <text x="104" y="700" fill="#8E8E9E" font-family="monospace" font-size="11">REALTIME SYNC · 99.9%</text>
+
+  <!-- Main Header -->
+  <text x="336" y="108" fill="#F4F4F6" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Elsory Store System</text>
+  <text x="336" y="132" fill="#8E8E9E" font-family="monospace" font-size="12">FULL-STACK E-COMMERCE &amp; INVENTORY OPERATIONS</text>
+
+  <rect x="1016" y="88" width="164" height="42" rx="21" fill="url(#accent-bar)"/>
+  <text x="1098" y="114" text-anchor="middle" fill="#050507" font-family="system-ui, sans-serif" font-size="13" font-weight="700">+ New Product</text>
+
+  <!-- 3 KPI Cards -->
+  <g>
+    <rect x="336" y="160" width="268" height="122" rx="20" fill="#141822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="360" y="192" fill="#8E8E9E" font-family="monospace" font-size="11" letter-spacing="1.2">TOTAL REVENUE</text>
+    <text x="360" y="236" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="32" font-weight="800">$48,920</text>
+    <rect x="360" y="248" width="84" height="22" rx="11" fill="#B8FF00" fill-opacity="0.16"/>
+    <text x="402" y="263" text-anchor="middle" fill="#B8FF00" font-family="monospace" font-size="11" font-weight="700">+24.8%</text>
+
+    <rect x="624" y="160" width="268" height="122" rx="20" fill="#141822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="648" y="192" fill="#8E8E9E" font-family="monospace" font-size="11" letter-spacing="1.2">ACTIVE ORDERS</text>
+    <text x="648" y="236" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="32" font-weight="800">1,284</text>
+    <rect x="648" y="248" width="96" height="22" rx="11" fill="#00E5A3" fill-opacity="0.16"/>
+    <text x="696" y="263" text-anchor="middle" fill="#00E5A3" font-family="monospace" font-size="11" font-weight="700">98% FULFILLED</text>
+
+    <rect x="912" y="160" width="268" height="122" rx="20" fill="#141822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="936" y="192" fill="#8E8E9E" font-family="monospace" font-size="11" letter-spacing="1.2">IN-STOCK SKUS</text>
+    <text x="936" y="236" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="32" font-weight="800">642</text>
+    <rect x="936" y="248" width="92" height="22" rx="11" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="982" y="263" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">AUTO-TRACKED</text>
+  </g>
+
+  <!-- Revenue Analytics Card -->
+  <rect x="336" y="304" width="530" height="414" rx="22" fill="#141822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="364" y="344" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Sales Performance</text>
+  <text x="364" y="366" fill="#8E8E9E" font-family="monospace" font-size="11">LIVE STOREFRONT METRICS</text>
+
+  <!-- Area Chart -->
+  <path d="M364 560 C420 530, 455 460, 510 475 C565 490, 600 405, 660 420 C720 435, 765 370, 838 385 L838 610 L364 610 Z" fill="url(#chart-fill)"/>
+  <path d="M364 560 C420 530, 455 460, 510 475 C565 490, 600 405, 660 420 C720 435, 765 370, 838 385" stroke="#B8FF00" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="660" cy="420" r="6" fill="#B8FF00" stroke="#0E1016" stroke-width="3"/>
+  <circle cx="838" cy="385" r="7" fill="#00E5A3" stroke="#0E1016" stroke-width="3"/>
+
+  <!-- Mini Bar Indicators -->
+  <g fill="#8E8E9E" font-family="monospace" font-size="11">
+    <text x="364" y="684">MON</text>
+    <text x="444" y="684">TUE</text>
+    <text x="524" y="684">WED</text>
+    <text x="604" y="684">THU</text>
+    <text x="684" y="684">FRI</text>
+    <text x="764" y="684">SAT</text>
+    <text x="816" y="684">SUN</text>
+  </g>
+
+  <!-- Recent Orders Panel -->
+  <rect x="888" y="304" width="292" height="414" rx="22" fill="#141822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="914" y="344" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Recent Orders</text>
+  <text x="914" y="366" fill="#8E8E9E" font-family="monospace" font-size="11">REALTIME CHECKOUT</text>
+
+  <!-- Order Rows -->
+  <g>
+    <rect x="912" y="390" width="244" height="68" rx="14" fill="#0D1017" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="930" y="418" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="14" font-weight="600">#ORD-4921</text>
+    <text x="930" y="440" fill="#8E8E9E" font-family="monospace" font-size="11">3 Items · Paid</text>
+    <text x="1138" y="428" text-anchor="end" fill="#B8FF00" font-family="monospace" font-size="14" font-weight="700">$240</text>
+
+    <rect x="912" y="472" width="244" height="68" rx="14" fill="#0D1017" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="930" y="500" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="14" font-weight="600">#ORD-4920</text>
+    <text x="930" y="522" fill="#8E8E9E" font-family="monospace" font-size="11">1 Item · Shipped</text>
+    <text x="1138" y="510" text-anchor="end" fill="#00E5A3" font-family="monospace" font-size="14" font-weight="700">$118</text>
+
+    <rect x="912" y="554" width="244" height="68" rx="14" fill="#0D1017" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="930" y="582" fill="#F4F4F6" font-family="system-ui, sans-serif" font-size="14" font-weight="600">#ORD-4919</text>
+    <text x="930" y="604" fill="#8E8E9E" font-family="monospace" font-size="11">5 Items · Paid</text>
+    <text x="1138" y="592" text-anchor="end" fill="#B8FF00" font-family="monospace" font-size="14" font-weight="700">$590</text>
+
+    <rect x="912" y="636" width="244" height="58" rx="14" fill="#B8FF00" fill-opacity="0.1" stroke="#B8FF00" stroke-opacity="0.25"/>
+    <text x="1034" y="670" text-anchor="middle" fill="#B8FF00" font-family="monospace" font-size="12" font-weight="700">ELSORY-STORE.VERCEL.APP</text>
+  </g>
+</svg>
